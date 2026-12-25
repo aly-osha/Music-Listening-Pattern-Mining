@@ -1,0 +1,48 @@
+{
+  "source_file": "dataset\\raw\\lastfm-dataset-1k.snappy.parquet",
+  "source_rows": 19098853,
+  "cleaning": {
+    "raw_rows": 19098853,
+    "missing_user": 0,
+    "missing_artist": 0,
+    "missing_track": 12,
+    "invalid_timestamp": 1,
+    "duplicate_rows": 1,
+    "cleaned_rows": 19098839
+  },
+  "cleaned_rows": 19098839,
+  "unique_users": 992,
+  "unique_artists": 173769,
+  "unique_tracks": 1083037,
+  "sessionization": {
+    "inactivity_gap_minutes": 30,
+    "sessions": 908877,
+    "events_in_sessions": 19098839,
+    "avg_events_per_session": 21.013667415942972,
+    "avg_items_per_artist_session": 8.390495083493146,
+    "avg_items_per_track_session": 17.88401510875509,
+    "median_session_minutes": 42.88333333333333
+  },
+  "identity_resolution": {
+    "artist": {
+      "id_column": "artist_id",
+      "name_column": "artist_name",
+      "ids_resolved": 107295,
+      "rows_renamed": 7961
+    },
+    "track": {
+      "id_column": "track_id",
+      "name_column": "track_name",
+      "ids_resolved": 960402,
+      "rows_renamed": 899
+    },
+    "method": "Most frequently recorded name per MusicBrainz ID; rows without an ID keep their recorded name."
+  },
+  "transaction_definition": "One transaction per listening session; the transaction is the set of distinct artists (or tracks) heard during that session. A new session starts after 30 minutes of inactivity.",
+  "note": "The Last.fm 1K extract contains user, timestamp, artist and track only. Genre is not present, so no genre items are mined.",
+  "timing_seconds": {
+    "load": 3.07,
+    "sessionize": 20.4,
+    "total": 200.12
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source_sessions_file": "C:\\Users\\ASUS\\Projects\\ML_projects\\Music-Listening-Pattern-Mining\\dataset\\processed\\sessions.parquet",
+  "sessions_used": 908877,
+  "config": {
+    "min_support_fraction": 0.001,
+    "min_confidence": 0.25,
+    "min_lift": 1.0,
+    "max_itemset_len": 4
+  },
+  "levels": {
+    "artist": {
+      "item_level": "artist",
+      "num_transactions": 908877,
+      "min_support_fraction": 0.001,
+      "min_support_count": 909,
+      "min_confidence": 0.25,
+      "min_lift": 1.0,
+      "max_itemset_len": 4,
+      "num_frequent_itemsets": 3795,
+      "num_rules": 756,
+      "elapsed_seconds": 61.582,
+      "peak_memory_mb": 874.08,
+      "empty_transactions": 0,
+      "duplicate_transactions_kept": 286432,
+      "max_itemset_size_mined": 3,
+      "itemsets_file": "C:\\Users\\ASUS\\Projects\\ML_projects\\Music-Listening-Pattern-Mining\\outputs\\frequent_itemsets_artist.csv",
+      "rules_file": "C:\\Users\\ASUS\\Projects\\ML_projects\\Music-Listening-Pattern-Mining\\outputs\\association_rules_artist.csv"
+    },
+    "track": {
+      "item_level": "track",
+      "num_transactions": 908877,
+      "min_support_fraction": 0.001,
+      "min_support_count": 909,
+      "min_confidence": 0.25,
+      "min_lift": 1.0,
+      "max_itemset_len": 4,
+      "num_frequent_itemsets": 1159,
+      "num_rules": 150,
+      "elapsed_seconds": 32.569,
+      "peak_memory_mb": 1252.49,
+      "empty_transactions": 0,
+      "duplicate_transactions_kept": 80772,
+      "max_itemset_size_mined": 3,
+      "itemsets_file": "C:\\Users\\ASUS\\Projects\\ML_projects\\Music-Listening-Pattern-Mining\\outputs\\frequent_itemsets_track.csv",
+      "rules_file": "C:\\Users\\ASUS\\Projects\\ML_projects\\Music-Listening-Pattern-Mining\\outputs\\association_rules_track.csv"
+    }
+  }
+}

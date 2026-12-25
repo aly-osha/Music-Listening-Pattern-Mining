@@ -1,0 +1,85 @@
+{
+  "item_level": "artist",
+  "num_transactions": 10000,
+  "sample": 10000,
+  "thresholds": [
+    0.005,
+    0.01,
+    0.02
+  ],
+  "all_itemsets_identical": true,
+  "results": [
+    {
+      "item_level": "artist",
+      "num_transactions": 10000,
+      "min_support_fraction": 0.005,
+      "min_support_count": 50,
+      "algorithm": "FP-Growth",
+      "num_itemsets": 228,
+      "elapsed_seconds": 0.247,
+      "peak_memory_mb": 7.47,
+      "identical_itemsets": true,
+      "apriori_to_fpgrowth_time_ratio": 910.16
+    },
+    {
+      "item_level": "artist",
+      "num_transactions": 10000,
+      "min_support_fraction": 0.005,
+      "min_support_count": 50,
+      "algorithm": "Apriori",
+      "num_itemsets": 228,
+      "elapsed_seconds": 224.81,
+      "peak_memory_mb": 11.11,
+      "identical_itemsets": true,
+      "apriori_to_fpgrowth_time_ratio": 910.16
+    },
+    {
+      "item_level": "artist",
+      "num_transactions": 10000,
+      "min_support_fraction": 0.01,
+      "min_support_count": 100,
+      "algorithm": "FP-Growth",
+      "num_itemsets": 60,
+      "elapsed_seconds": 0.134,
+      "peak_memory_mb": 6.82,
+      "identical_itemsets": true,
+      "apriori_to_fpgrowth_time_ratio": 108.02
+    },
+    {
+      "item_level": "artist",
+      "num_transactions": 10000,
+      "min_support_fraction": 0.01,
+      "min_support_count": 100,
+      "algorithm": "Apriori",
+      "num_itemsets": 60,
+      "elapsed_seconds": 14.475,
+      "peak_memory_mb": 6.99,
+      "identical_itemsets": true,
+      "apriori_to_fpgrowth_time_ratio": 108.02
+    },
+    {
+      "item_level": "artist",
+      "num_transactions": 10000,
+      "min_support_fraction": 0.02,
+      "min_support_count": 200,
+      "algorithm": "FP-Growth",
+      "num_itemsets": 6,
+      "elapsed_seconds": 0.142,
+      "peak_memory_mb": 6.82,
+      "identical_itemsets": true,
+      "apriori_to_fpgrowth_time_ratio": 1.26
+    },
+    {
+      "item_level": "artist",
+      "num_transactions": 10000,
+      "min_support_fraction": 0.02,
+      "min_support_count": 200,
+      "algorithm": "Apriori",
+      "num_itemsets": 6,
+      "elapsed_seconds": 0.179,
+      "peak_memory_mb": 6.94,
+      "identical_itemsets": true,
+      "apriori_to_fpgrowth_time_ratio": 1.26
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+item_level,num_transactions,min_support_fraction,min_support_count,algorithm,num_itemsets,elapsed_seconds,peak_memory_mb,identical_itemsets,apriori_to_fpgrowth_time_ratio
+artist,10000,0.005,50,FP-Growth,228,0.247,7.47,True,910.16
+artist,10000,0.005,50,Apriori,228,224.81,11.11,True,910.16
+artist,10000,0.01,100,FP-Growth,60,0.134,6.82,True,108.02
+artist,10000,0.01,100,Apriori,60,14.475,6.99,True,108.02
+artist,10000,0.02,200,FP-Growth,6,0.142,6.82,True,1.26
+artist,10000,0.02,200,Apriori,6,0.179,6.94,True,1.26
